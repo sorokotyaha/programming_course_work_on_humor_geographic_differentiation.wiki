@@ -1,0 +1,1 @@
+Welcome to the programming_course_work_on_humor_geogrephic_differetiation wiki!
