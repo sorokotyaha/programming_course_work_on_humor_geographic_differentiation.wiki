@@ -9,4 +9,4 @@
 # https://zenodo.org/record/1451841#.XHLxTegzY2x
 # https://snap.stanford.edu/data/memetracker9.html
 
-*Список джерел може збільшуватись з часом
+[[Wikipedia:asterisk|asterisk]] * Список джерел може збільшуватись з часом
