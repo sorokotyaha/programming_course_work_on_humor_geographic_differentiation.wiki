@@ -1,1 +1,1 @@
-Welcome to the programming_course_work_on_humor_geogrephic_differetiation wiki!
+programming_course_work_on_humor_geogrephic_differetiation - це репозиторій для курсової роботи для курсу Основ Програмування APPS 02.19 на тему "Дослідження зміни гумору із зміною географічного розташування"
